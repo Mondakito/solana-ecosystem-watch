@@ -1,0 +1,36 @@
+{
+  "anomalies": [],
+  "collection_errors": [],
+  "generated_at": "2026-08-05T14:14:57.545029+00:00",
+  "metrics": {
+    "absolute_slot": 123456,
+    "block_height": 98765,
+    "circulating_supply": 5000000,
+    "current_activated_stake": 1000,
+    "current_vote_accounts": 2,
+    "delinquent_activated_stake": 20,
+    "delinquent_stake_pct": 1.961,
+    "delinquent_vote_accounts": 1,
+    "epoch": 777,
+    "epoch_progress_pct": 50.0,
+    "health": "ok",
+    "inflation_initial": 0.08,
+    "inflation_terminal": 0.015,
+    "slot_index": 500,
+    "slots_in_epoch": 1000,
+    "total_supply": 6000000
+  },
+  "schema_version": "1.0",
+  "source": {
+    "methods": [
+      "getHealth",
+      "getEpochInfo",
+      "getSlot",
+      "getBlockHeight",
+      "getVoteAccounts",
+      "getInflationGovernor",
+      "getSupply"
+    ],
+    "rpc_url": "https://api.mainnet-beta.solana.com"
+  }
+}

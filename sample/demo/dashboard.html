@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solana Ecosystem Watch</title><style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#131b2e;--text:#e8eefc;--muted:#9aa8c7;--accent:#55d6be;--warn:#f4c95d;--high:#ff7b7b}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#0b1020,#172544);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:48px 22px}h1{font-size:clamp(2rem,5vw,4rem);margin:0 0 8px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:30px 0}.card{background:var(--panel);border:1px solid #283552;border-radius:16px;padding:20px}.card span{display:block;color:var(--muted);font-size:.85rem}.card strong{display:block;font-size:1.7rem;margin-top:6px}section{background:rgba(19,27,46,.8);border:1px solid #283552;border-radius:16px;padding:22px;margin-top:18px}li{margin:10px 0}li.ok{color:var(--accent)}li.medium{color:var(--warn)}li.high{color:var(--high)}details{margin-top:22px}pre{white-space:pre-wrap;overflow:auto;background:#090e1a;padding:16px;border-radius:12px;color:#c7d2eb}
+</style></head><body><main><p class="muted">PUBLIC JSON-RPC · NO KEYS · READ-ONLY</p><h1>Solana Ecosystem Watch</h1><p class="muted">Generated 2026-08-05T14:14:57.545029+00:00</p>
+<div class="grid"><article class="card"><span>RPC health</span><strong>ok</strong></article><article class="card"><span>Epoch</span><strong>777 · 50.0%</strong></article><article class="card"><span>Block height</span><strong>98765</strong></article><article class="card"><span>Delinquent stake</span><strong>1.961%</strong></article></div><section><h2>Alerts</h2><ul><li class='ok'>No threshold alerts in this snapshot.</li></ul></section><section><h2>Validator view</h2><p>Current vote accounts: <b>2</b> · Delinquent: <b>1</b> · Slot: <b>123456</b></p></section><details><summary>Raw report JSON</summary><pre>{
+  &quot;anomalies&quot;: [],
+  &quot;collection_errors&quot;: [],
+  &quot;generated_at&quot;: &quot;2026-08-05T14:14:57.545029+00:00&quot;,
+  &quot;metrics&quot;: {
+    &quot;absolute_slot&quot;: 123456,
+    &quot;block_height&quot;: 98765,
+    &quot;circulating_supply&quot;: 5000000,
+    &quot;current_activated_stake&quot;: 1000,
+    &quot;current_vote_accounts&quot;: 2,
+    &quot;delinquent_activated_stake&quot;: 20,
+    &quot;delinquent_stake_pct&quot;: 1.961,
+    &quot;delinquent_vote_accounts&quot;: 1,
+    &quot;epoch&quot;: 777,
+    &quot;epoch_progress_pct&quot;: 50.0,
+    &quot;health&quot;: &quot;ok&quot;,
+    &quot;inflation_initial&quot;: 0.08,
+    &quot;inflation_terminal&quot;: 0.015,
+    &quot;slot_index&quot;: 500,
+    &quot;slots_in_epoch&quot;: 1000,
+    &quot;total_supply&quot;: 6000000
+  },
+  &quot;schema_version&quot;: &quot;1.0&quot;,
+  &quot;source&quot;: {
+    &quot;methods&quot;: [
+      &quot;getHealth&quot;,
+      &quot;getEpochInfo&quot;,
+      &quot;getSlot&quot;,
+      &quot;getBlockHeight&quot;,
+      &quot;getVoteAccounts&quot;,
+      &quot;getInflationGovernor&quot;,
+      &quot;getSupply&quot;
+    ],
+    &quot;rpc_url&quot;: &quot;https://api.mainnet-beta.solana.com&quot;
+  }
+}</pre></details></main></body></html>
